@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "792124577317",
+    "project_id": "yin-myo-nyein-e9f94",
+    "storage_bucket": "yin-myo-nyein-e9f94.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:792124577317:android:7cbb11e9115a8162d711cc",
+        "android_client_info": {
+          "package_name": "com.yinmyonyein.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB-uEwdoJYcVl4gpyY7Hxt3tMkPBokLyDQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
