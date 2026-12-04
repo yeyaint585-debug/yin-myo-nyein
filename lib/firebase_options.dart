@@ -9,6 +9,7 @@ class DefaultFirebaseOptions {
     }
     switch (defaultTargetPlatform) {
       case TargetPlatform.android:
+        return android;
       case TargetPlatform.iOS:
       case TargetPlatform.macOS:
       case TargetPlatform.windows:
@@ -19,6 +20,14 @@ class DefaultFirebaseOptions {
         );
     }
   }
+
+  static const FirebaseOptions android = FirebaseOptions(
+    apiKey: 'AIzaSyB-uEwdoJYcVl4gpyY7Hxt3tMkPBokLyDQ',
+    appId: '1:792124577317:android:7cbb11e9115a8162d711cc',
+    messagingSenderId: '792124577317',
+    projectId: 'yin-myo-nyein-e9f94',
+    storageBucket: 'yin-myo-nyein-e9f94.firebasestorage.app',
+  );
 
   static const FirebaseOptions web = FirebaseOptions(
     apiKey: 'AIzaSyAEIc7hjpQ1irK_32yyw3m_HtE_xKYGk08',
